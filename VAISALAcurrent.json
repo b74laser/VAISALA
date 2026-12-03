@@ -1,67 +1,67 @@
 {
-  "timestamp_iso": "2026-12-02T19:59:35",
-  "unix_time": 1796259575.8098223,
-  "temperature_c": 22.9,
-  "humidity_rh": 40.1,
+  "timestamp_iso": "2026-12-02T20:04:41",
+  "unix_time": 1796259881.8714907,
+  "temperature_c": 24.0,
+  "humidity_rh": 40.4,
   "recognized_digits": {
     "T1": "2",
-    "T2": "2",
-    "T3": "9",
+    "T2": "4",
+    "T3": "0",
     "H1": "4",
     "H2": "0",
-    "H3": "1"
+    "H3": "4"
   },
   "digit_results": {
     "T1": {
       "digit": "2",
-      "score": 10377744.0,
+      "score": 10593978.0,
       "confidence": null,
       "engine_used": "template_after_low_keras_confidence",
-      "keras_confidence": 0.13334150612354279
+      "keras_confidence": 0.13430790603160858
     },
     "T2": {
-      "digit": "2",
-      "score": 10768792.0,
+      "digit": "4",
+      "score": 16908024.0,
       "confidence": null,
       "engine_used": "template_after_low_keras_confidence",
-      "keras_confidence": 0.16700208187103271
+      "keras_confidence": 0.1262587606906891
     },
     "T3": {
-      "digit": "9",
-      "score": 15444662.0,
+      "digit": "0",
+      "score": 15384926.0,
       "confidence": null,
       "engine_used": "template_after_low_keras_confidence",
-      "keras_confidence": 0.1476515829563141
+      "keras_confidence": 0.14184211194515228
     },
     "H1": {
       "digit": "4",
-      "score": 7961692.0,
+      "score": 10308820.0,
       "confidence": null,
       "engine_used": "template_after_low_keras_confidence",
-      "keras_confidence": 0.15780554711818695
+      "keras_confidence": 0.24947598576545715
     },
     "H2": {
       "digit": "0",
-      "score": 8433496.0,
+      "score": 9483123.0,
       "confidence": null,
       "engine_used": "template_after_low_keras_confidence",
-      "keras_confidence": 0.42189696431159973
+      "keras_confidence": 0.27216917276382446
     },
     "H3": {
-      "digit": "1",
-      "score": 6008941.0,
+      "digit": "4",
+      "score": 9823135.0,
       "confidence": null,
       "engine_used": "template_after_low_keras_confidence",
-      "keras_confidence": 0.16096311807632446
+      "keras_confidence": 0.222442626953125
     }
   },
   "scores": {
-    "T1": 10377744.0,
-    "T2": 10768792.0,
-    "T3": 15444662.0,
-    "H1": 7961692.0,
-    "H2": 8433496.0,
-    "H3": 6008941.0
+    "T1": 10593978.0,
+    "T2": 16908024.0,
+    "T3": 15384926.0,
+    "H1": 10308820.0,
+    "H2": 9483123.0,
+    "H3": 9823135.0
   },
   "engine_requested": "keras_then_template",
   "engine_used": "template_after_low_keras_confidence",
