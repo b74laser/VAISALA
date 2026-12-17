@@ -1,71 +1,82 @@
 {
-  "timestamp_iso": "2026-12-17T00:07:39",
-  "unix_time": 1797484059.9687667,
-  "temperature_c": 31.4,
-  "humidity_rh": 39.6,
+  "timestamp_iso": "2026-12-17T00:12:51",
+  "unix_time": 1797484371.8039505,
+  "temperature_c": 31.9,
+  "humidity_rh": 39.4,
   "recognized_digits": {
     "T1": "3",
     "T2": "1",
-    "T3": "4",
+    "T3": "9",
     "H1": "3",
     "H2": "9",
-    "H3": "6"
+    "H3": "4"
   },
   "digit_results": {
     "T1": {
       "digit": "3",
-      "score": 10703229.0,
+      "score": 10951646.0,
       "confidence": null,
       "engine_used": "template_after_low_keras_confidence",
-      "keras_confidence": 0.16499166190624237
+      "keras_confidence": 0.17377375066280365
     },
     "T2": {
       "digit": "1",
-      "score": 8487630.0,
+      "score": 8542943.0,
       "confidence": null,
       "engine_used": "template_after_low_keras_confidence",
-      "keras_confidence": 0.16206274926662445
+      "keras_confidence": 0.1600135713815689
     },
     "T3": {
-      "digit": "4",
-      "score": 16652693.0,
+      "digit": "9",
+      "score": 8187837.0,
       "confidence": null,
       "engine_used": "template_after_low_keras_confidence",
-      "keras_confidence": 0.10922197997570038
+      "keras_confidence": 0.17350156605243683
     },
     "H1": {
       "digit": "3",
-      "score": 11512410.0,
+      "score": 11262919.0,
       "confidence": null,
       "engine_used": "template_after_low_keras_confidence",
-      "keras_confidence": 0.19575843214988708
+      "keras_confidence": 0.19490796327590942
     },
     "H2": {
       "digit": "9",
-      "score": 8879453.0,
-      "confidence": null,
-      "engine_used": "template_after_low_keras_confidence",
-      "keras_confidence": 0.5941207408905029
+      "score": null,
+      "confidence": 0.6573523879051208,
+      "engine_used": "keras",
+      "probabilities": {
+        "0": 0.055802036076784134,
+        "1": 0.036092936992645264,
+        "2": 0.014479395002126694,
+        "3": 0.11256586760282516,
+        "4": 0.030245745554566383,
+        "5": 0.025552643463015556,
+        "6": 0.02482103556394577,
+        "7": 0.008193276822566986,
+        "8": 0.03489462658762932,
+        "9": 0.6573523879051208
+      }
     },
     "H3": {
-      "digit": "6",
-      "score": 8098454.0,
+      "digit": "4",
+      "score": 5342172.0,
       "confidence": null,
       "engine_used": "template_after_low_keras_confidence",
-      "keras_confidence": 0.22776132822036743
+      "keras_confidence": 0.1721007227897644
     }
   },
   "scores": {
-    "T1": 10703229.0,
-    "T2": 8487630.0,
-    "T3": 16652693.0,
-    "H1": 11512410.0,
-    "H2": 8879453.0,
-    "H3": 8098454.0
+    "T1": 10951646.0,
+    "T2": 8542943.0,
+    "T3": 8187837.0,
+    "H1": 11262919.0,
+    "H2": null,
+    "H3": 5342172.0
   },
   "engine_requested": "keras_then_template",
-  "engine_used": "template_after_low_keras_confidence",
-  "keras_confidence": null,
+  "engine_used": "keras, template_after_low_keras_confidence",
+  "keras_confidence": 0.6573523879051208,
   "rotation": "180",
   "rotation_degrees": -1.5,
   "main_crop": {
